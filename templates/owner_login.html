@@ -1,0 +1,26 @@
+{% extends 'layout.html' %}
+{% block content %}
+
+<div class="login-wrapper">
+
+    <div class="login-container">
+        <h2 class="text-center mb-4">Owner Login</h2>
+
+        <form method="POST">
+            <div class="mb-3">
+                <label>Email</label>
+                <input type="email" name="email" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label>Password</label>
+                <input type="password" name="password" class="form-control" required>
+            </div>
+
+            <button class="btn btn-login w-100">Login</button>
+        </form>
+    </div>
+
+</div>
+
+{% endblock %}

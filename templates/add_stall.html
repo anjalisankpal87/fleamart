@@ -1,0 +1,45 @@
+{% extends 'layout.html' %}
+{% block content %}
+<style>
+body{
+      background:hsl(191, 82%, 57%) !important; 
+
+}
+</style>
+
+<div class="container mt-5">
+    <h2 class="mb-4">Add New Stall</h2>
+
+    <form method="POST" class="row g-3">
+        <!-- Event Selection -->
+        <div class="col-md-6">
+            <label for="event" class="form-label">Select Event</label>
+            <select name="event" id="event" class="form-select" required>
+                <option value="">--Select Event--</option>
+                {% for event in events %}
+                <option value="{{ event.id }}">{{ event.name }} ({{ event.date }})</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <!-- Stall Number -->
+        <div class="col-md-6">
+            <label for="stall" class="form-label">Stall Number</label>
+            <input type="text" class="form-control" name="stall" id="stall" placeholder="Enter stall number" required>
+        </div>
+
+        <!-- Price -->
+        <div class="col-md-6">
+            <label for="price" class="form-label">Price (₹)</label>
+            <input type="number" class="form-control" name="price" id="price" placeholder="Enter price" required>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="col-12">
+            <button type="submit" class="btn btn-primary">Add Stall</button>
+            <a href="/owner" class="btn btn-secondary">Cancel</a>
+        </div>
+    </form>
+</div>
+
+{% endblock %}

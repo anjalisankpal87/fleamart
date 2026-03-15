@@ -1,0 +1,34 @@
+{% extends 'layout.html' %}
+{% block content %}
+
+<div class="container mt-5">
+    <h2 class="mb-4">All Bookings</h2>
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Booking ID</th>
+                <th>Seller Name</th>
+                <th>Phone</th>
+                <th>Stall No</th>
+                <th>Event Name</th>
+                <th>Price</th>
+             
+            </tr>
+        </thead>
+        <tbody>
+            {% for b in bookings %}
+            <tr>
+                <td>{{ b.id }}</td>
+                <td>{{ b.name }}</td>
+                <td>{{ b.phone }}</td>
+                <td>{{ b.stall_no }}</td>
+                <td>{{ b.event_name }}</td>
+                <td>₹{{ b.price }}</td>
+            
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+
+{% endblock %}

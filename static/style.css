@@ -1,0 +1,100 @@
+/* background */
+body{
+    background: url("/static/images/5.jpg") no-repeat center center/cover;
+    height:100vh;
+}
+
+/* center */
+.login-wrapper{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:90vh;
+}
+
+/* container */
+.login-container{
+    background: rgba(0,0,0,0.75);
+    backdrop-filter: blur(10px);
+    color:white;
+}
+
+
+
+/* OWNER LOGIN title */
+.login-container h1{
+    color:#ffffff;
+    font-weight:bold;
+}
+
+/* labels Email Password */
+.login-container label{
+    color:#ffffff;
+    font-size:20px;
+    margin-bottom:10px;
+}
+
+/* inputs */
+.login-container .form-control{
+    border-radius:20px;
+}
+
+/* button */
+.btn-login{
+    background:#ff7a18;
+    color:white;
+    font-weight:bold;
+    border-radius:20px;
+}
+
+.btn-login:hover{
+    background:#e56700;
+}
+/* FORCE WHITE TEXT IN LOGIN */
+.login-container,
+.login-container * {
+    color: white !important;
+}
+
+/* but input text black */
+.login-container input{
+    color: black !important;
+}
+/* dashboard container */
+.dashboard-box{
+    background: rgba(0,0,0,0.75);
+    padding:10px;
+    border-radius:10px;
+}
+
+/* heading white */
+.dashboard-title{
+    color:rgb(224, 39, 39);
+    font-weight:bold;
+}
+
+
+/* full page center */
+.dashboard-wrapper{
+    display:flex;
+    justify-content:center;   /* horizontal center */
+    align-items:center;       /* vertical center */
+    height:90vh;              /* full screen height */
+}
+
+/* dashboard box */
+.dashboard-container{
+    background: rgba(0,0,0,0.7);
+    padding:40px;
+    width:500px;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(0,0,0,0.5);
+    color:white;
+}
+
+
+
+
+
+
+

@@ -1,0 +1,48 @@
+{% extends 'layout.html' %}
+{% block content %}
+
+<style>
+/* page background */
+body{
+    background: url("/static/images/6.jpg") no-repeat center center/cover;
+}
+
+/* center box */
+.about-wrapper{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:85vh;
+}
+
+/* main box */
+.about-box{
+    width:500px;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    text-align:center;
+}
+</style>
+
+<div class="about-wrapper">
+
+    <div class="about-box">
+        <h2>About Fleamart</h2>
+
+        <p>
+            Fleamart is a stall booking system.<br>
+            where event owners can create events and add stall.<br>
+            Sellers can book stalls online.<br>
+            Built using Flask, MySQL, CSS and Bootstrap.
+        </p>
+
+        <div class="mt-4 p-3 rounded" style="background:#007bff;color:white;">
+            <strong>Made by:</strong> Anjali Sankpal
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}

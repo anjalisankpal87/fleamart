@@ -1,0 +1,38 @@
+{% extends 'layout.html' %}
+{% block content %}
+
+<div class="container mt-5" style="max-width: 600px;">
+    <div class="card p-4 shadow">
+        <h3 class="mb-3 text-center">Seller Panel</h3>
+        <form method="POST">
+            
+            <!-- Select existing seller -->
+            <div class="mb-3">
+                <label class="form-label">Select Existing Seller</label>
+                <select name="seller_id" class="form-select">
+                    <option value="" selected disabled>Choose seller</option>
+                    {% for s in sellers %}
+                    <option value="{{ s.id }}">{{ s.name }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <hr>
+
+            <!-- Add new seller -->
+            <h5 class="mb-2 text-center">OR Add New Seller</h5>
+            <div class="mb-3">
+                <label class="form-label">Seller Name</label>
+                <input type="text" name="new_name" class="form-control" placeholder="Enter name">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Phone Number</label>
+                <input type="text" name="new_phone" class="form-control" placeholder="Enter phone">
+            </div>
+
+            <button type="submit" class="btn btn-success w-100">Submit</button>
+        </form>
+    </div>
+</div>
+
+{% endblock %}

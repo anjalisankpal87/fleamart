@@ -1,0 +1,37 @@
+{% extends 'layout.html' %}
+{% block content %}
+<style>
+body{
+      background:hsl(189, 84%, 60%) !important; 
+
+}
+</style>
+
+<div class="container mt-5">
+    <h3>My Bookings</h3>
+
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Stall No</th>
+                <th>Event</th>
+                <th>Price</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for b in bookings %}
+            <tr>
+                <td>{{ b.stall_no }}</td>
+                <td>{{ b.event_name }}</td>
+                <td>₹{{ b.price }}</td>
+                <td>
+                    <a href="/cancel/{{ b.id }}/{{ b.stall_id }}" class="btn btn-danger btn-sm">Cancel</a>
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+
+{% endblock %}

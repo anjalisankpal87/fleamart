@@ -1,0 +1,25 @@
+{% extends 'layout.html' %}
+{% block content %}
+
+<div class="card p-4 shadow text-center">
+<h3>Payment</h3>
+
+<h4>Amount: ₹{{amount}}</h4>
+
+<form method="POST">
+    <select name="method" class="form-select mb-3">
+        <option value="upi">UPI</option>
+        <option value="cash">Cash</option>
+        <option value="card">Card</option>
+        <option value="other">Other</option>
+    </select>
+
+    <button class="btn btn-success w-100">Pay Now</button>
+</form>
+
+
+
+
+</div>
+
+{% endblock %}

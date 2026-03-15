@@ -1,0 +1,22 @@
+{% extends 'layout.html' %}
+{% block content %}
+<style>
+body{
+      background:hsl(130, 84%, 50%) !important; 
+
+}
+</style>
+<div class="container mt-4">
+    <h3 class="text-center mb-4 text-black">Select Event</h3>
+
+    {% for e in events %}
+    <div class="card p-3 mb-2">
+        {{ e.name }} - {{ e.location }}
+        <a href="/stalls/{{ e.id }}" class="btn btn-primary btn-sm float-end">
+            View Stalls
+        </a>
+    </div>
+    {% endfor %}
+</div>
+
+{% endblock %}

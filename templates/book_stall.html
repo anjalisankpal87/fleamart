@@ -1,0 +1,33 @@
+{% extends 'layout.html' %}
+{% block content %}
+
+<div class="container mt-5">
+    <h3>Book Stall</h3>
+
+    <p>Stall No: {{ stall.stall_no }}</p>
+    <p>Price: ₹{{ stall.price }}</p>
+    <p>Status: 
+        {% if stall.status|lower == 'available' %}
+            <span class="text-success">Available</span>
+        {% else %}
+            <span class="text-danger">Booked</span>
+        {% endif %}
+    </p>
+
+    {% if stall.status|lower == 'available' %}
+    <form method="post">
+        <label>Select Seller:</label>
+        <select name="seller_id" class="form-select mb-2" required>
+            <option value="">--Select--</option>
+            {% for s in sellers %}
+            <option value="{{ s.id }}">{{ s.name }} ({{ s.phone }})</option>
+            {% endfor %}
+        </select>
+        <button class="btn btn-success">Book Now</button>
+    </form>
+    {% else %}
+    <p class="text-danger">This stall is already booked.</p>
+    {% endif %}
+</div>
+
+{% endblock %}

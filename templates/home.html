@@ -1,0 +1,23 @@
+{% extends 'layout.html' %}
+{% block content %}
+
+<style>
+/* Smaller, centered container */
+.small-container {
+    max-width: 500px; /* adjust width as needed */
+    margin: 3rem auto; /* center horizontally with top/bottom spacing */
+    padding: 2rem; /* less padding than p-3 */
+}
+</style>
+
+<div class="container small-container text-center bg-light rounded shadow">
+    <h1 class="display-4 fw-bold mb-3">Fleamart</h1>
+    <p class="lead mb-3">Event Stall Booking System</p>
+
+    <div class="d-flex justify-content-center flex-wrap gap-3">
+        <a href="/owner_login" class="btn btn-dark btn-lg px-4">🔐 Owner Panel</a>
+        <a href="/events" class="btn btn-success btn-lg px-4">🛍 Seller Panel</a>
+    </div>
+</div>
+
+{% endblock %}
